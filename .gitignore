@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# MATLAB / Octave temp
+octave-workspace
+*.asv
+
+# Compiled binaries (rebuild from source)
+main
+*.o
+*.out
+*.exe
+*.a
+
+# Source reports (PDF versions are uploaded instead)
+*.docx
+*.doc
+
+# IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+.directory
+desktop.ini
+*.swp
+*~
+
+# Visual Studio project files (source .cpp is enough)
+*.vcxproj
+*.vcxproj.filters
+*.sln
